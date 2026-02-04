@@ -23,13 +23,12 @@ public class Exercise19_06 {
     public static <E extends Comparable<E>> E max(ArrayList<E> list) {
         // Implement this method
         E max = list.get(0);
-
-        for(int i = 1; i < list.size(); i++){
-            if(list.get(i).compareTo(max) > 0){
+        System.out.println(list.size());
+        for(int i = 1; i < list.size(); i++){ // Because the max integer starts at the first index, we can start at the second index at i = 1
+            if(list.get(i).compareTo(max) > 0){ // compares if the value is greater than 0
                 max = list.get(i);
             }
         }
-
         return max;
     }
 
